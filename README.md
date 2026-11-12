@@ -62,6 +62,9 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 **AX 글로벌 인재육성 제4기 천안형**  
 `2026.09 — Present`
 
+**충청권 ICT 현장적용 프로젝트**  
+`2026.10 — Present`
+
 **LikeLion at Sangmyung University 11th**  
 `2023.03 — 2023.12`
 
