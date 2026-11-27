@@ -10,6 +10,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 
 | Project | Period | Description | Link |
 | --- | --- | --- | --- |
+| **TechBrief** | 2026 | 새 기술 소식을 특허 127만 건 기반 규칙 판정과 근거 대조가 달린 기술 보고서 초안으로 만드는 웹 서비스 (AX 액션러닝 · 8인 팀장) | [Details](https://github.com/khyun-0123/techbrief#readme) |
 | **EasyWeb** | 2026 | 복잡한 기관 홈페이지의 주요 기능을 찾아 큰 버튼으로 재구성하는 접근성 중심 Chrome 확장 프로그램 | [Details](https://github.com/khyun-0123/easyweb#readme) |
 | **BarSense** 🏆| 2026 | 바벨의 기울기와 반복 횟수를 감지하고 세트·휴식 기록을 관리하는 부착형 센서·모바일 앱 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) |
 | **Science Arc VR** | 2026 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) |
