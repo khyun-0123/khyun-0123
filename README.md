@@ -45,7 +45,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 
 ## 🏆 Awards
 
-- **AX 우수팀 (1위 · 단독 수상팀)** — TechBrief *(2026 천안형 글로벌 인재육성 사업)* `2026`
+- **AX 우수팀 (1위 · 단독 수상팀)** — TechBrief *(2026 천안형 글로벌 인재육성 사업)* `2026` · [Certificate](https://github.com/khyun-0123/techbrief/blob/main/award-techbrief.png)
 - **우수상** — BarSense *(상명대학교 2026학년도 창업경진대회)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/award-barsense-invention.png)
 - **최우수상** — 흡연환경 개선 프로젝트 *(지역사회와 리빙랩)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/award-smoke.png)
 - **우수상** — 산불지기 *(제1사단 창업경진대회)* `2025` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/award-wildfire.png)
