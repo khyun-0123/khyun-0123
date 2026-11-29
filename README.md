@@ -76,8 +76,8 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 
 ## 📜 Certifications & Learning
 
-- **Google AI Fundamentals** — Google · Coursera `2026.07`
-  - [Verify Credential](https://coursera.org/verify/HUL7DG5SF74L) · [Certificate](./etc/google-ai-fundamentals.png)
+- **Google AI Professional Certificate** — Google · Coursera `2026.11`
+  - [Verify Credential](https://coursera.org/verify/professional-cert/I6BVD33XMZ4E)
 
 ---
 
