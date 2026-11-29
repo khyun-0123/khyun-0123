@@ -60,11 +60,11 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 **청년 공공 AX 서포터즈 - 행정안전부 X NIA**  
 `2026.09 — Present`
 
-**AX 글로벌 인재육성 제4기 천안형**  
-`2026.09 — Present`
-
 **충청권 ICT 현장적용 프로젝트**  
 `2026.10 — Present`
+
+**AX 글로벌 인재육성 제4기 천안형**  
+`2026.09 — 2026.11`
 
 **LikeLion at Sangmyung University 11th**  
 `2023.03 — 2023.12`
