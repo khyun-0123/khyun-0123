@@ -8,6 +8,9 @@ BarSense는 혼자 바벨 운동을 할 때 봉의 기울기를 확인하기 어
 바벨에 부착한 센서에서 움직임 데이터를 수집하고,
 모바일 앱에서 기울기와 반복 횟수를 확인한 뒤 운동 기록으로 저장하는 흐름을 구현했습니다.
 
+Arduino 목업(1차 시제품)에서 시작해 ESP32-C3·BMI270 기반으로 직접 설계한 BLE 보드(2차 시제품)까지 만들었고,
+이 센서로 벤치프레스 좌우 기울기를 측정한 예비 실험을 **2026 SMIRP 학술대회**에서 포스터로 전시·발표했습니다.
+
 <p align="left">
   <img src="./compact-concept.png" width="85%">
   <br>
@@ -32,9 +35,9 @@ BarSense의 기본 사용 흐름은 다음과 같습니다.
 
 ---
 
-## 🛠 Current Prototype
+## 🛠 1st Prototype · Arduino 목업
 
-현재 목업은 다음 부품으로 구성했습니다.
+초기 기능 검증 목업은 다음 부품으로 구성했습니다.
 
 - Arduino Uno
 - MPU-6050 관성 센서
@@ -55,7 +58,7 @@ Android 앱으로 전송하는 구조입니다.
 
 `MPU-6050` → `Arduino Uno` → `HC-06` → `Android App`
 
-현재 목업에서는 갤럭시 기기와 연결해 기울기 변화를 실시간으로 확인하고,
+이 목업에서는 갤럭시 기기와 연결해 기울기 변화를 실시간으로 확인하고,
 운동 선택부터 세트 종료·휴식·기록 저장까지 이어지는 흐름을 구현했습니다.
 
 <p align="left">
@@ -101,8 +104,8 @@ Kotlin과 Jetpack Compose를 사용해
 
 SwiftUI를 사용해 동일한 운동 흐름과 UI 구조를 구현했습니다.
 
-현재 iOS 앱은 화면과 기록 흐름까지 구현된 상태이며,
-실제 센서 연동은 HC-06이 아닌 BLE 기반 장치로 전환한 뒤 검증할 계획입니다.
+2차 시제품(A-M7S)은 BLE로 기울기·가속도 데이터를 보내며,
+학술대회 예비 측정에서는 iPhone 앱으로 데이터를 받아 기록했습니다.
 
 ---
 
@@ -134,8 +137,8 @@ SwiftUI를 사용해 동일한 운동 흐름과 UI 구조를 구현했습니다.
 현재 사용한 HC-06은 Bluetooth Classic 모듈이기 때문에
 Android 연결에는 사용할 수 있지만 iPhone의 BLE 통신에는 그대로 사용할 수 없습니다.
 
-따라서 소형화 제품에서는
-ESP32-C3 기반 BLE 구조로 전환하는 방향을 설계했습니다.
+따라서 2차 시제품에서는
+ESP32-C3 기반 BLE 구조로 전환했습니다.
 
 ### Manual Set Completion
 
@@ -150,25 +153,65 @@ ESP32-C3 기반 BLE 구조로 전환하는 방향을 설계했습니다.
 현재 목업은 Arduino Uno·브레드보드·USB 전원을 사용하기 때문에
 실제 휴대 제품으로 사용하기에는 크기가 큽니다.
 
-이를 개선하기 위해 ESP32-C3, BMI270, 배터리와 충전 회로를 사용하는
-소형화 구조를 검토했습니다.
+이를 개선하기 위해 ESP32-C3와 BMI270을 사용하는 PCB를 직접 설계·제작하고,
+3D 프린팅 케이스에 넣어 봉에 스트랩으로 고정하는 2차 시제품을 만들었습니다.
 
 ---
 
-## 🚀 Productization Plan
+## 🚀 2nd Prototype & Productization
 
-후속 제품의 목표 구조는 다음과 같습니다.
+2차 시제품(A-M7S)과 이후 제품의 목표 구조는 다음과 같습니다.
 
 - ESP32-C3 기반 BLE 통신
 - BMI270 6축 IMU
-- 약 80×25mm PCB 배치안
+- 직접 설계·제작한 PCB (KiCad)
+- 3D 프린팅 케이스와 스트랩 고정
 - 약 90×32×20mm 본체 목표
 - 독립 스트랩 2개
 - 바벨 회전을 줄이기 위한 접촉 리브
 - 배터리와 USB-C 충전 구조
 
 상단 대표 이미지는 실제 완성품 사진이 아닌 **제작 전 소형화 개념 렌더**입니다.
-KiCad 파일도 회로와 배선이 완성된 제작용 PCB가 아니라 부품 배치 검토안입니다.
+실제 2차 시제품과 PCB 기판은 아래 학술대회 사진에서 볼 수 있습니다.
+
+---
+
+## 🎓 2026 SMIRP 학술대회 · 포스터 전시와 발표
+
+**바벨 부착 센서의 벤치프레스 좌우 기울기 측정 예비 검증**
+
+- **포스터 전시 · 2026-11-26**: 포스터와 함께 1차 시제품(Arduino 목업)·2차 시제품(A-M7S)·PCB 기판, 앱 화면을 두고 방문자에게 시연·설명했습니다.
+- **발표 · 2026-11-29**: 현장 발표가 영상 제출로 바뀌어, 10분 발표 영상을 녹화해 제출했습니다.
+- **연구 질문**: 센서로 잰 반복별 좌우 기울기가 그립 차이를 구분할 만큼 안정적인가?
+- **방법**: 참가자 2명 × 그립 6가지 = 12세트, 가속도·자이로 초당 25회 기록
+- **결과**: 그립을 바꾼 차이(0.1–0.3°)가 같은 그립 안 반복 차이(약 0.5°)보다 작아 이번 측정으로는 구분되지 않았습니다. 대신 장착 보정, 기울기 계산 방식, 자동 세트 중단 기준이라는 센서 오차 원인 3가지를 찾았습니다.
+
+<p align="left">
+  <a href="./smirp-2026/BarSense_SMIRP_2026_poster.pdf"><img src="./smirp-2026/poster-preview.jpg" width="60%" alt="BarSense 학술대회 포스터"></a>
+  <br>
+  <sub>학술대회 포스터 · 이미지를 누르면 <a href="./smirp-2026/BarSense_SMIRP_2026_poster.pdf">PDF</a>로 볼 수 있습니다</sub>
+</p>
+
+<p align="left">
+  <img src="./smirp-2026/booth-poster.jpg" width="42%" alt="BarSense 포스터와 시연 테이블">
+  <img src="./smirp-2026/prototypes.jpg" width="42%" alt="1차 시제품, 2차 시제품, PCB 기판과 앱 화면">
+  <br>
+  <sub>포스터와 시연 테이블 · 1차 시제품, 2차 시제품(A-M7S), PCB 기판</sub>
+</p>
+
+<p align="left">
+  <img src="./smirp-2026/visitors-poster.jpg" width="28%" alt="포스터를 보는 방문자들">
+  <img src="./smirp-2026/demo-explain.jpg" width="28%" alt="방문자에게 센서를 시연하는 모습">
+  <img src="./smirp-2026/tablet-explain.jpg" width="28%" alt="태블릿으로 앱 화면을 설명하는 모습">
+  <br>
+  <sub>포스터 앞 방문자 · 센서 시연 · 태블릿으로 앱 화면 설명</sub>
+</p>
+
+<p align="left">
+  <img src="./smirp-2026/team-booth.jpg" width="42%" alt="소프트밸런스 팀 부스 사진">
+  <br>
+  <sub>소프트밸런스 팀 부스</sub>
+</p>
 
 ---
 
@@ -182,13 +225,16 @@ KiCad 파일도 회로와 배선이 완성된 제작용 PCB가 아니라 부품 
 - 벤치프레스와 스쿼트 시연 자료 확보
 - iOS와 Android 앱 UI 구현
 - Arduino 펌웨어와 모바일 앱 소스 정리
-- 소형화 제품의 기구·PCB 배치 방향 설계
+- ESP32-C3·BMI270 기반 2차 시제품(A-M7S) PCB·케이스 제작
+- 2차 시제품과 iPhone 앱의 BLE 연결, 예비 측정 12세트 기록
+- 학술대회 포스터로 예비 측정 결과와 센서 오차 원인 정리
 
 ### 추가 검증이 필요한 내용
 
 - 운동별 반복 횟수 정확도
 - 장시간 Bluetooth 연결 안정성
-- BLE 기반 iOS 실센서 연결
+- 장착 보정·기울기 계산 개선 후 그립 차이 재측정
+- Android와 2차 시제품의 실기기 BLE 연결
 - 배터리와 충전 회로
 - 금속 바벨에 부착했을 때의 BLE 수신 안정성
 - 스트랩의 회전·풀림·진동 안전성
@@ -202,9 +248,10 @@ KiCad 파일도 회로와 배선이 완성된 제작용 PCB가 아니라 부품 
 - Android 실시간 기울기 연동 구현
 - 운동 세트·휴식·기록 관리 앱 개발
 - iOS·Android·Arduino 소스 구성
-- 소형화 제품 개념과 초기 PCB 배치안 설계
+- 소형화 제품 개념 설계와 2차 시제품(A-M7S) PCB·케이스 제작
 - 사업계획서와 제품화 검증 계획 수립
 - **2026학년도 상명대학교 창업경진대회 우수상 수상** 🏆
+- **2026 SMIRP 학술대회 포스터 전시(11/26)·발표 영상 제출(11/29)**
 
 <p align="left">
   <img src="./award-barsense-invention.png" width="32%">
@@ -223,5 +270,5 @@ KiCad 파일도 회로와 배선이 완성된 제작용 PCB가 아니라 부품 
 **Design & Product Planning**  
 `Bluetooth Classic` `KiCad` `Hardware Prototyping`
 
-**Future Product Concept**  
-`ESP32-C3` `BLE` `BMI270`
+**2nd Prototype (A-M7S)**  
+`ESP32-C3` `BLE` `BMI270` `PlatformIO` `KiCad`
