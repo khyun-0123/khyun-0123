@@ -103,7 +103,7 @@
   <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf"><img src="./competition-2026/deck-cover.jpg" width="56%" alt="창업경진대회 발표자료 표지"></a>
   <img src="./competition-2026/award-kimjaehyun.png" width="24%" alt="수상확인서">
   <br>
-  <sub>📄 <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf">발표자료 PDF</a> (12장) · 수상확인서 (학번·생년월일 가림)</sub>
+  <sub>📄 <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf">발표자료 PDF</a> (본편 27장, 15분 영상 발표에 쓴 최종본) · 수상확인서 (학번·생년월일 가림)</sub>
 </p>
 
 ---
