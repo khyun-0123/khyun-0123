@@ -17,7 +17,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | **돌봄e음** | 2026.10.21 – 11.17 | 통합돌봄 신청부터 판정·지원계획·모니터링까지 잇는 공공서비스 웹 플랫폼 · **5인 팀 「P들의반란」 · UI/UX·프론트엔드** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md) · 💻 [코드](https://github.com/p-rebel/Dolbom-eum) · ▶ [영상](https://youtu.be/TugMutPtbhA) |
 | **BarSense** 🏆 | 2026.09.14 – 11.26 | 바벨에 붙인 센서로 기울기·반복 횟수를 재고 세트·휴식을 기록하는 센서·모바일 앱 · **팀장 · 앱 개발 · 창업경진대회 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) · 🔒 |
 | **Science Arc VR** | 2026.06.17 – 08.27 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 · **팀 「왜안되지연구소」 · 생명과학 구역 개발 · XR 상호작용** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) · ▶ [영상](https://youtu.be/yarv2uz097o) |
-| **포장 적합성 검사** 🚧 | 2026.11.09 – 진행 중 | 의료기기 포장 직전 사진으로 라벨·UDI를 포장기준과 대조해 적합·주의·부적합을 판정하는 웹 MVP (충청권 ICT 현장적용 과제) · **3인 팀 「현장개발단」 팀장 · AI·OCR·판정 로직** | 🔒 |
+| **의료기기 포장 적합성 검사** 🚧 | 2026.11.09 – 진행 중 | 의료기기 포장 직전 사진으로 라벨·UDI를 포장기준과 대조해 적합·주의·부적합을 판정하는 웹 MVP (충청권 ICT 현장적용 과제) · **3인 팀 「현장개발단」 팀장 · AI·OCR·판정 로직** | 🔒 |
 | **TraChat** 🏆 | 2023.05.16 – 09.20 | 판결문 데이터 기반 교통사고 형량 예측 AI 챗봇 · **데이터 수집·전처리 · 챗봇·서버 개발 · KT 부문 TOP 3 · 교내 대표작** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/detail-trachat.md) · 🔒 |
 
 <details>
