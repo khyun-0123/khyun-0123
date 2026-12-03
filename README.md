@@ -17,6 +17,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | **돌봄e음** | 2026.10.21 – 11.17 | 통합돌봄 신청부터 판정·지원계획·모니터링까지 잇는 공공서비스 웹 플랫폼 · **5인 팀 「P들의반란」 · UI/UX·프론트엔드** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md) · 💻 [코드](https://github.com/p-rebel/Dolbom-eum) · ▶ [영상](https://youtu.be/TugMutPtbhA) |
 | **BarSense** 🏆 | 2026.09.14 – 11.26 | 바벨에 붙인 센서로 기울기·반복 횟수를 재고 세트·휴식을 기록하는 센서·모바일 앱 · **팀장 · 앱 개발 · 창업경진대회 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) · 🔒 |
 | **Science Arc VR** | 2026.06.17 – 08.27 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 · **팀 「왜안되지연구소」 · 생명과학 구역 개발 · XR 상호작용** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) · ▶ [영상](https://youtu.be/yarv2uz097o) |
+| **포장 적합성 검사** 🚧 | 2026.11.09 – 진행 중 | 의료기기 포장 직전 사진으로 라벨·UDI를 포장기준과 대조해 적합·주의·부적합을 판정하는 웹 MVP (충청권 ICT 현장적용 과제) · **3인 팀 「현장개발단」 팀장 · AI·OCR·판정 로직** | 🔒 |
 | **TraChat** 🏆 | 2023.05.16 – 09.20 | 판결문 데이터 기반 교통사고 형량 예측 AI 챗봇 · **데이터 수집·전처리 · 챗봇·서버 개발 · KT 부문 TOP 3 · 교내 대표작** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/detail-trachat.md) · 🔒 |
 
 <details>
@@ -26,7 +27,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 
 | Project | Period | 소개 · 내 역할 | Links |
 | --- | --- | --- | --- |
-| **Wi-Fi Sensing Fall Detection** | 2026 | ESP32 Wi-Fi CSI로 낙상 감지의 가능성과 한계를 검증한 실험형 프로젝트 · **팀장** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wifi-sensing/detail-wifi.md) · ▶ [영상](https://youtu.be/SbuymPcJXyY) |
+| **Wi-Fi Sensing Fall Detection** | 2026 | ESP32 Wi-Fi CSI로 낙상 감지의 가능성과 한계를 검증한 실험형 프로젝트 · **5인 팀 「저희도새내기에요」 팀장** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wifi-sensing/detail-wifi.md) · ▶ [영상](https://youtu.be/SbuymPcJXyY) |
 | **DateOne** | 2025 | 커플 데이트 비용 기록·정산 iOS 앱, TestFlight 베타 배포 · **1인 개발** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/date-one/detail-dateone.md) · 🔒 |
 | **Assignment Calendar** | 2023 | LMS 과제와 Google Calendar를 연동한 일정 자동화 도구 | 💻 [코드](https://github.com/khyun-0123/sangmyung_todo_calender) |
 | **Tomato Market** | 2023 | 디지털 격차 완화를 위한 농수산물 거래 Web & Android 서비스 | 💻 [코드](https://github.com/khyun-0123/nongga-mart-project) |
@@ -42,7 +43,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | Project / Activity | Period | 소개 · 내 역할 | Links |
 | --- | --- | --- | --- |
 | **안서동 흡연환경 개선 프로젝트** 🏆 | 2026 | 현장조사·설문·국민신문고 문의로 대학가 담배꽁초 문제 해결안을 만든 리빙랩 · **팀 대표 · 최우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/detail-smoking.md) |
-| **산불지기** 🏆 | 2025 | CO·VOC 센서와 LoRa, AI 판단으로 산불을 조기에 감지하는 AIoT 창업 프로젝트 · **팀 대표 · 발표 · 소프트웨어·AI · 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/detail-wildfire.md) |
+| **산불지기** 🏆 | 2025 | CO·VOC 센서와 LoRa, AI 판단으로 산불을 조기에 감지하는 AIoT 창업 프로젝트 · **발표 · 소프트웨어·AI · 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/detail-wildfire.md) |
 
 ---
 
