@@ -8,7 +8,9 @@ TraChat은 사용자가 자신의 교통사고 상황을 입력하면,
 정해진 질문이나 일부 사고 유형 중심의 기존 서비스와 달리,
 사용자가 자신의 사고 상황을 직접 입력하고 예측 결과를 확인할 수 있도록 개발했습니다.
 
-[🏫 Featured on Sangmyung University Instagram](https://www.instagram.com/p/CzdMbSzxgBM/)
+팀 프로젝트 · 2023 · 데이터 수집·전처리 · 챗봇 설계
+
+🏆 **KT 부문 TOP 3** — 2023 AWS · KT AICE 빅데이터·AI 경진대회 · [Certificate](./award-trachat.png) · [🏫 학교 공식 Instagram 소개](https://www.instagram.com/p/CzdMbSzxgBM/)
 
 ---
 
@@ -140,16 +142,14 @@ AI 모델의 예측 결과를 정해진 응답 형태로 사용자에게 제공�
 - KoBERT 기반 형벌·형량 예측 모델 개발
 - 카카오 챗봇 기반 형량 예측 서비스 구현
 - **2023 AWS · KT AICE 빅데이터·AI 경진대회 KT 부문 TOP 3** 🏆
-- [학교 공식 Instagram 게시물](https://www.instagram.com/p/CzdMbSzxgBM/)
 
 <p align="left">
-  <img src="./award-trachat.png" width="32%">
+  <img src="./award-trachat.png" width="32%" alt="AWS · KT AICE 빅데이터·AI 경진대회 KT 부문 TOP 3 상장">
 </p>
 
 ---
 
 ## 🛠 Tech Stack
 
-`Python` `KoBERT` `GPT-3.5 Turbo`
-`Flask` `Selenium` `Kakao Chatbot`
-`Webhook` `Google Colab`
+**AI · Data** `Python` `KoBERT` `GPT-3.5 Turbo` `Selenium` `Google Colab`  
+**Service** `Flask` `Kakao Chatbot` `Webhook`

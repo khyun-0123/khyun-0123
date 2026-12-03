@@ -3,7 +3,13 @@
 > **ESP32와 Wi-Fi CSI를 활용해 저비용 낙상 감지의 가능성과 한계를 검증하고,
 > 이를 안전 모니터링 창업 아이디어로 확장한 프로젝트**
 
-[▶ Project Video](https://youtu.be/SbuymPcJXyY?si=OuZVVarYVgGhGvIr)
+팀 프로젝트 · 2026 · 팀장 · 2026 모두의 창업 아이디어 제출
+
+<p align="left">
+  <a href="https://youtu.be/SbuymPcJXyY"><img src="https://img.youtube.com/vi/SbuymPcJXyY/maxresdefault.jpg" width="60%" alt="Wi-Fi Sensing 프로젝트 영상 썸네일"></a>
+  <br>
+  <sub>▶ <a href="https://youtu.be/SbuymPcJXyY">프로젝트 영상 보기</a></sub>
+</p>
 
 카메라나 웨어러블 없이도 Wi-Fi 신호 변화를 이용해
 사람의 움직임과 낙상 상황을 감지할 수 있는지 직접 실험한 프로젝트입니다.
@@ -72,15 +78,11 @@ Python을 이용해 CSI 값을 실시간 그래프로 시각화했습니다.
 신호가 어떻게 변화하는지 직접 관찰하며
 낙상 판단에 활용할 수 있는 특징을 탐색했습니다.
 
-<!--
-이미지 출처:
-'모두의 창업.pdf' 4페이지
-ESP32-S3 + 공유기 + 노트북 + CSI Monitor가 함께 나온 실제 실험 환경 사진
-파일명 추천: csi-environment.jpg
--->
 
 <p align="left">
-  <img src="./csi-environment.png" width="75%">
+  <img src="./csi-environment.png" width="75%" alt="ESP32-S3, 공유기, 노트북과 CSI 모니터로 구성한 실험 환경">
+  <br>
+  <sub>ESP32-S3 CSI 수집 실험 환경</sub>
 </p>
 
 ---
@@ -186,16 +188,11 @@ I/Q 값을 64개의 amplitude 값으로 변환하고,
 이를 통해 기존 모델을 그대로 적용하기보다
 **실제 장비와 환경에 맞는 데이터 수집, 전처리와 재학습이 필요하다는 점**을 확인했습니다.
 
-<!--
-이미지 출처:
-'1-8주차_보고서.pdf' 8페이지
-또는 '8주차_활동보고서.pdf'
-empty / walk / fall 실험 및 CSI 데이터 분석 그래프 영역
-파일명 추천: csi-analysis.png
--->
 
 <p align="left">
-  <img src="./csi-analysis.png" width="75%">
+  <img src="./csi-analysis.png" width="75%" alt="empty, walk, fall 조건별 CSI 데이터 분석 그래프">
+  <br>
+  <sub>empty · walk · fall 조건별 CSI 분석</sub>
 </p>
 
 ---
@@ -227,15 +224,11 @@ Wi-Fi CSI만으로 모든 사고를 판단하기보다
 **사고 발생 직후 이상 상황을 빠르게 감지하고
 관리자가 대응할 수 있는 시간을 확보하는 것**입니다.
 
-<!--
-이미지 출처:
-'모두의 창업.pdf' 3페이지
-'하이브리드 안전 모니터링 시스템 흐름도'
-파일명 추천: hybrid-system.png
--->
 
 <p align="left">
-  <img src="./hybrid-system.png" width="80%">
+  <img src="./hybrid-system.png" width="80%" alt="CSI 전역 감지와 CCTV·Vision 교차 검증을 결합한 하이브리드 안전 모니터링 흐름도">
+  <br>
+  <sub>하이브리드 안전 모니터링 구조</sub>
 </p>
 
 ---
