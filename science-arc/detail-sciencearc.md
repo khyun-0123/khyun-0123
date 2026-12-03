@@ -2,6 +2,19 @@
 
 > **스토리 기반의 초등학생용 VR 과학 교육 콘텐츠**
 
+팀 프로젝트 · 2026 · 2026 AI·가상융합(XR) 서비스 개발자 경진대회 출품 · **생명과학 구역 개발 · XR 상호작용 · 실기기 QA**
+
+<p>
+  <b>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 (2분) →</a></b> &nbsp;·&nbsp;
+  <b>▶ <a href="https://youtu.be/BjZi0REktIc">전체 플레이 영상 (32분) →</a></b>
+</p>
+
+<p align="left">
+  <a href="https://youtu.be/yarv2uz097o"><img src="./scene-logo.jpg" width="70%" alt="Science Arc 로고와 중앙 연구소의 태양계 모형"></a>
+  <br>
+  <sub>Science Arc 중앙 연구소 · 이 페이지의 장면은 데모 영상과 전체 플레이 영상에서 캡처했습니다</sub>
+</p>
+
 Science Arc는 초등학생을 대상으로,
 가상 연구소를 탐험하며 과학 원리를 직접 체험하는 VR 교육 프로젝트입니다.
 
@@ -11,14 +24,6 @@ Science Arc는 초등학생을 대상으로,
 
 과학 개념을 단순히 설명하는 방식에서 벗어나,
 **VR의 공간감과 상호작용을 활용해 직접 관찰하고 조작하며 학습하는 경험**을 목표로 개발했습니다.
-
-팀 프로젝트 · 2026 · 생명과학 구역 개발 · XR 상호작용 · 실기기 QA · 2026 AI·가상융합(XR) 서비스 개발자 경진대회 출품
-
-<p align="left">
-  <a href="https://youtu.be/yarv2uz097o"><img src="./scene-logo.jpg" width="70%" alt="Science Arc 로고와 중앙 연구소의 태양계 모형"></a>
-  <br>
-  <sub>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 (2분)</a> · <a href="https://youtu.be/BjZi0REktIc">전체 플레이 영상 (32분)</a> · 이 페이지의 장면은 두 영상에서 캡처했습니다</sub>
-</p>
 
 <p align="left">
   <img src="./scene-intro.jpg" width="42%" alt="안내 캐릭터가 사이언스 아크를 소개하는 장면">

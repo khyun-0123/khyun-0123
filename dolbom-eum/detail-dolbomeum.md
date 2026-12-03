@@ -2,22 +2,12 @@
 
 > **지역사회 통합돌봄의 신청부터 판정·지원계획·서비스 연계·모니터링까지 한 흐름으로 잇는 공공서비스 웹 플랫폼**
 
-팀 프로젝트 · 2026.11 · 청년공공AX서포터즈 · 5인 팀 (P-Rebel) · UI/UX·프론트엔드 담당
+팀 프로젝트 · 2026.11 · 청년공공AX서포터즈 · 5인 팀 (P-Rebel) · **UI/UX·프론트엔드**
 
-<table>
-<tr>
-<td align="center" width="1000">
-<h3>▶ <a href="https://youtu.be/TugMutPtbhA">서비스&nbsp;시연&nbsp;영상&nbsp;보기&nbsp;→</a></h3>
-<sub>신청자의 통합돌봄 신청부터 담당자의 신청 확인·후속 처리까지</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="1000">
-<h3>🔧 <a href="https://github.com/p-rebel/Dolbom-eum#readme">프로젝트&nbsp;저장소&nbsp;보기&nbsp;→</a></h3>
-<sub>로컬 시연 방법 · 설계·검증 문서 · 소스 코드</sub>
-</td>
-</tr>
-</table>
+<p>
+  <b>💻 <a href="https://github.com/p-rebel/Dolbom-eum#readme">코드·문서 보기 →</a></b> &nbsp;·&nbsp;
+  <b>▶ <a href="https://youtu.be/TugMutPtbhA">시연 영상 →</a></b>
+</p>
 
 <p align="left">
   <a href="https://youtu.be/TugMutPtbhA"><img src="./screen-home.jpg" width="85%" alt="돌봄e음 홈 화면: 살던 곳에서 이어지는 돌봄, 돌봄 신청하기 버튼"></a>

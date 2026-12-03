@@ -2,15 +2,19 @@
 
 > **판결문 데이터 기반의 교통사고 형량 예측 AI 챗봇**
 
+팀 프로젝트 · 2023 · AWS · KT AICE 빅데이터·AI 경진대회 · **데이터 수집·전처리 · 챗봇 설계**
+
+🏆 **KT 부문 TOP 3** — 2023 AWS · KT AICE 빅데이터·AI 경진대회 · [Certificate](./award-trachat.png)
+
+<p>
+  <b>🏫 <a href="https://www.instagram.com/p/CzdMbSzxgBM/">학교 공식 Instagram 소개 →</a></b>
+</p>
+
 TraChat은 사용자가 자신의 교통사고 상황을 입력하면,
 **판결문 데이터를 기반으로 학습한 AI 모델을 통해 예상 형벌과 형량을 제공하는 챗봇 서비스**입니다.
 
 정해진 질문이나 일부 사고 유형 중심의 기존 서비스와 달리,
 사용자가 자신의 사고 상황을 직접 입력하고 예측 결과를 확인할 수 있도록 개발했습니다.
-
-팀 프로젝트 · 2023 · 데이터 수집·전처리 · 챗봇 설계
-
-🏆 **KT 부문 TOP 3** — 2023 AWS · KT AICE 빅데이터·AI 경진대회 · [Certificate](./award-trachat.png) · [🏫 학교 공식 Instagram 소개](https://www.instagram.com/p/CzdMbSzxgBM/)
 
 ---
 
@@ -135,7 +139,7 @@ AI 모델의 예측 결과를 정해진 응답 형태로 사용자에게 제공�
 
 ---
 
-## 🏆 Result
+## 📌 Result
 
 - 교통사고 관련 판결문 약 3만 건 수집
 - 약 2.8만 건 규모의 학습 데이터 구성
