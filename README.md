@@ -17,7 +17,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | **돌봄e음** | 2026 | 통합돌봄 신청부터 판정·지원계획·모니터링까지 잇는 공공서비스 웹 플랫폼 · **5인 팀 · UI/UX·프론트엔드** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md) · 💻 [코드](https://github.com/p-rebel/Dolbom-eum) · ▶ [영상](https://youtu.be/TugMutPtbhA) |
 | **BarSense** 🏆 | 2026 | 바벨에 붙인 센서로 기울기·반복 횟수를 재고 세트·휴식을 기록하는 센서·모바일 앱 · **대표 · 앱 개발 · 창업경진대회 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) · 🔒 |
 | **Science Arc VR** | 2026 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 · **생명과학 구역 개발 · XR 상호작용** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) · ▶ [영상](https://youtu.be/yarv2uz097o) |
-| **TraChat** 🏆 | 2023 | 판결문 데이터 기반 교통사고 형량 예측 AI 챗봇 · **데이터 수집·전처리 · 챗봇 설계 · KT 부문 TOP 3** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/detail-trachat.md) |
+| **TraChat** 🏆 | 2023 | 판결문 데이터 기반 교통사고 형량 예측 AI 챗봇 · **데이터 수집·전처리 · 챗봇 설계 · KT 부문 TOP 3** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/detail-trachat.md) · 💻 [코드](https://github.com/khyun-0123/trachat) |
 
 <details>
 <summary><b>Other Development Projects</b></summary>
