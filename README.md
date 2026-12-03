@@ -14,9 +14,9 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | --- | --- | --- | --- |
 | **TechBrief** 🏆 | 2026.10.10 – 11.28 | 기술 담당자의 4~5시간 보고서 작업을 약 2분으로 줄인 기술 보고서 자동화 웹 서비스 · **8인 팀장 · AX 우수팀 1위** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/techbrief/detail-techbrief.md) · 💻 [코드](https://github.com/khyun-0123/techbrief) |
 | **EasyWeb** | 2026.10.17 – 11.23 | 기관 홈페이지의 주요 기능을 큰 버튼 6개로 다시 보여 주는 접근성 Chrome 확장 · **1인 개발** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/easyweb/detail-easyweb.md) · 💻 [코드](https://github.com/khyun-0123/easyweb) |
-| **돌봄e음** | 2026.10.21 – 11.17 | 통합돌봄 신청부터 판정·지원계획·모니터링까지 잇는 공공서비스 웹 플랫폼 · **5인 팀 · UI/UX·프론트엔드** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md) · 💻 [코드](https://github.com/p-rebel/Dolbom-eum) · ▶ [영상](https://youtu.be/TugMutPtbhA) |
-| **BarSense** 🏆 | 2026.09.14 – 11.26 | 바벨에 붙인 센서로 기울기·반복 횟수를 재고 세트·휴식을 기록하는 센서·모바일 앱 · **대표 · 앱 개발 · 창업경진대회 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) · 🔒 |
-| **Science Arc VR** | 2026.06.17 – 08.27 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 · **생명과학 구역 개발 · XR 상호작용** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) · ▶ [영상](https://youtu.be/yarv2uz097o) |
+| **돌봄e음** | 2026.10.21 – 11.17 | 통합돌봄 신청부터 판정·지원계획·모니터링까지 잇는 공공서비스 웹 플랫폼 · **5인 팀 「P들의반란」 · UI/UX·프론트엔드** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md) · 💻 [코드](https://github.com/p-rebel/Dolbom-eum) · ▶ [영상](https://youtu.be/TugMutPtbhA) |
+| **BarSense** 🏆 | 2026.09.14 – 11.26 | 바벨에 붙인 센서로 기울기·반복 횟수를 재고 세트·휴식을 기록하는 센서·모바일 앱 · **팀장 · 앱 개발 · 창업경진대회 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) · 🔒 |
+| **Science Arc VR** | 2026.06.17 – 08.27 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 · **팀 「왜안되지연구소」 · 생명과학 구역 개발 · XR 상호작용** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) · ▶ [영상](https://youtu.be/yarv2uz097o) |
 | **TraChat** 🏆 | 2023.05.16 – 09.20 | 판결문 데이터 기반 교통사고 형량 예측 AI 챗봇 · **데이터 수집·전처리 · 챗봇·서버 개발 · KT 부문 TOP 3 · 교내 대표작** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/detail-trachat.md) · 🔒 |
 
 <details>
@@ -42,7 +42,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | Project / Activity | Period | 소개 · 내 역할 | Links |
 | --- | --- | --- | --- |
 | **안서동 흡연환경 개선 프로젝트** 🏆 | 2026 | 현장조사·설문·국민신문고 문의로 대학가 담배꽁초 문제 해결안을 만든 리빙랩 · **팀 대표 · 최우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/detail-smoking.md) |
-| **산불지기** 🏆 | 2025 | CO·VOC 센서와 LoRa, AI 판단으로 산불을 조기에 감지하는 AIoT 창업 프로젝트 · **소프트웨어·AI · 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/detail-wildfire.md) |
+| **산불지기** 🏆 | 2025 | CO·VOC 센서와 LoRa, AI 판단으로 산불을 조기에 감지하는 AIoT 창업 프로젝트 · **팀 대표 · 발표 · 소프트웨어·AI · 우수상** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/detail-wildfire.md) |
 
 ---
 
