@@ -17,7 +17,7 @@ Science Arc는 초등학생을 대상으로,
 <p align="left">
   <a href="https://youtu.be/yarv2uz097o"><img src="./scene-logo.jpg" width="70%" alt="Science Arc 로고와 중앙 연구소의 태양계 모형"></a>
   <br>
-  <sub>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 보기</a> · 이 페이지의 장면은 모두 데모 영상에서 캡처했습니다</sub>
+  <sub>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 (2분)</a> · <a href="https://youtu.be/BjZi0REktIc">전체 플레이 영상 (32분)</a> · 이 페이지의 장면은 두 영상에서 캡처했습니다</sub>
 </p>
 
 <p align="left">
@@ -62,7 +62,7 @@ Science Arc는 중앙 연구소를 중심으로
 
 - 🫀 **생명과학**
   - 구강 → 식도 → 위 → 소장 → 대장
-  - 인체 내부를 이동하며 소화 과정 체험 (제가 담당한 구역 · 데모 영상에는 포함되지 않음)
+  - 인체 내부를 이동하며 소화 과정 체험 (제가 담당한 구역 · [아래 장면](#-life-science-area))
 
 각 구역에서 획득한 에너지 코어는 중앙 연구소의 진행 상태에 반영되며,
 네 개의 코어를 모두 모으면 최종 코어 복원 단계로 이어집니다.
@@ -106,6 +106,35 @@ Science Arc는 중앙 연구소를 중심으로
 - 플레이어 행동과 미션 진행 조건 연동
 - 구역별 피드백 및 진행 로직 구성
 - 기관 간 이동과 전체 플레이 흐름 조정
+
+<p align="left">
+  <img src="./life-mouth.jpg" width="42%" alt="구강: 치아가 음식물을 잘게 부수는 저작 작용 안내">
+  <img src="./life-chew.jpg" width="42%" alt="구강: 망치 도구로 음식물을 직접 부수는 상호작용">
+  <br>
+  <sub>① 구강 — 치아의 저작 작용을 설명하고, 플레이어가 도구로 음식물을 직접 부숩니다</sub>
+</p>
+
+<p align="left">
+  <img src="./life-esophagus.jpg" width="42%" alt="식도: 고리 모양 통로를 따라 다음 기관으로 이동">
+  <img src="./life-stomach.jpg" width="42%" alt="위: 음식물을 소화액과 섞는 MIX 미션 진행 표시">
+  <br>
+  <sub>② 식도 — 통로를 따라 이동 · ③ 위 — 음식물을 섞는 미션 (MIX 1/3)</sub>
+</p>
+
+<p align="left">
+  <img src="./life-small-intestine.jpg" width="42%" alt="소장: 융털 모형에서 당·단백질·지방 영양소를 흡수 경로에 배치">
+  <img src="./life-large-intestine.jpg" width="42%" alt="대장: 수분을 흡수하고 에너지 코어를 찾는 안내">
+  <br>
+  <sub>④ 소장 — 융털에서 당·단백질·지방 영양소 흡수 · ⑤ 대장 — 수분을 흡수하고 에너지 코어 찾기</sub>
+</p>
+
+<p align="left">
+  <img src="./life-ending.jpg" width="42%" alt="네 구역의 코어를 모두 모은 뒤 임무 종료 화면">
+  <br>
+  <sub>코어를 모두 모으면 중앙 연구소에서 임무 종료</sub>
+</p>
+
+<sub>▶ 생명과학 구역을 포함한 전체 플레이 영상 (약 32분): <a href="https://youtu.be/BjZi0REktIc?t=1630">27:10부터 생명과학 구역 보기</a></sub>
 
 ---
 
