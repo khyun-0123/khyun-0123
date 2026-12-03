@@ -12,7 +12,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | --- | --- | --- | --- |
 | **TechBrief** 🏆 | 2026 | 기술 담당자의 4~5시간 보고서 작업을 약 2분으로 줄인, 자사 위협·기회 판정·근거 대조 기반 기술 보고서 자동화 웹 서비스 (AX 액션러닝 · 8인 팀장 · 1위) | [Details](https://github.com/khyun-0123/techbrief#readme) |
 | **EasyWeb** | 2026 | 복잡한 기관 홈페이지의 주요 기능을 찾아 큰 버튼으로 재구성하는 접근성 중심 Chrome 확장 프로그램 | [Details](https://github.com/khyun-0123/easyweb#readme) |
-| **BarSense** 🏆| 2026 | 바벨의 기울기와 반복 횟수를 감지하고 세트·휴식 기록을 관리하는 부착형 센서·모바일 앱 (2026 SMIRP 학술대회 포스터 발표) | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) |
+| **BarSense** 🏆| 2026 | 바벨의 기울기와 반복 횟수를 감지하고 세트·휴식 기록을 관리하는 부착형 센서·모바일 앱 (창업경진대회 우수상 · SMIRP 학술대회 포스터 발표) | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) |
 | **Science Arc VR** | 2026 | 초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md) |
 | **Wi-Fi Sensing Fall Detection** | 2026 | ESP32 기반 Wi-Fi CSI 낙상 감지 가능성과 한계를 검증한 실험형 프로젝트 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/wifi-sensing/detail-wifi.md) |
 | **DateOne** | 2025 | 커플 데이트 비용 정산을 위한 개인 iOS 서비스 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/date-one/detail-dateone.md) |
@@ -46,7 +46,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 ## 🏆 Awards
 
 - **AX 우수팀 (1위 · 단독 수상팀)** — TechBrief *(2026 천안형 글로벌 인재육성 사업)* `2026` · [Certificate](https://github.com/khyun-0123/techbrief/blob/main/award-techbrief.png)
-- **우수상** — BarSense *(상명대학교 2026학년도 창업경진대회)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/award-barsense-invention.png)
+- **우수상** — BarSense *(상명대학교 2026학년도 창업경진대회)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/competition-2026/award-kimjaehyun.png)
 - **최우수상** — 흡연환경 개선 프로젝트 *(지역사회와 리빙랩)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/award-smoke.png)
 - **우수상** — 산불지기 *(제1사단 창업경진대회)* `2025` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/award-wildfire.png)
 - **KT 부문 TOP 3** — TraChat *(AWS · KT AICE 빅데이터·AI 경진대회)* `2023` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/award-trachat.png)
