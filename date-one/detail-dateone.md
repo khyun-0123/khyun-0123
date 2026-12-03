@@ -2,17 +2,21 @@
 
 > **커플의 공동 지출 기록·분석·정산을 위한 iOS 가계부 서비스**
 
-개인 프로젝트 · 2025 · 기획·iOS 개발·TestFlight 베타 배포
+개인 프로젝트 · 2025 · **기획 · iOS 개발 · TestFlight 베타 배포**
+
+<p>
+  <b>🔒 코드 비공개</b>
+</p>
+
+<p align="left">
+  <img src="./dateone-icon.jpg" width="42%" alt="DateOne 앱 아이콘">
+</p>
 
 DateOne은 커플이 데이트 과정에서 발생한 지출을 함께 기록하고,
 각자의 소비 내역을 확인하며 정산할 수 있도록 개발한 개인 iOS 프로젝트입니다.
 
 단순한 개인 가계부와 달리 하나의 지출 기록 안에
 **누가 결제했는지 함께 관리하고, 두 사람의 소비를 비교할 수 있는 구조**를 중심으로 개발했습니다.
-
-<p align="left">
-  <img src="./dateone-icon.jpg" width="42%" alt="DateOne 앱 아이콘">
-</p>
 
 ---
 

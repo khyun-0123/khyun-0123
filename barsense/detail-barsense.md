@@ -2,25 +2,17 @@
 
 > **바벨에 붙인 센서로 기울기와 반복 횟수를 확인하고, 세트·휴식·운동 기록을 앱에서 관리하는 부착형 센서·모바일 앱**
 
-소프트밸런스 팀 프로젝트 · 2026 · 대표 · 소프트웨어 담당
+팀 프로젝트 · 2026 · 소프트밸런스 팀 · **대표 · 소프트웨어**
 
 🏆 **우수상** — 2026학년도 상명대학교 창업경진대회 · [Certificate](./competition-2026/award-kimjaehyun.png)  
 🎓 **포스터 전시·발표** — 2026 SMIRP 학술대회 (11/26 전시 · 11/29 영상 발표)
 
-<table>
-<tr>
-<td align="center" width="1000">
-<h3>🔎 <a href="https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md">프로젝트&nbsp;상세&nbsp;페이지&nbsp;보기&nbsp;→</a></h3>
-<sub>Soft Balance 팀 페이지 · 시제품 · 대회 자료 · 팀원 수상확인서 · 검증 현황</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="1000">
-<h3>📄 <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf">창업경진대회&nbsp;발표자료</a> · <a href="./smirp-2026/BarSense_SMIRP_2026_발표자료.pdf">학술대회&nbsp;발표자료</a> · <a href="./smirp-2026/BarSense_SMIRP_2026_poster.pdf">포스터</a></h3>
-<sub>대회마다 실제로 쓴 최종본 PDF</sub>
-</td>
-</tr>
-</table>
+<p>
+  <b>🔎 <a href="https://github.com/Soft-Balance/.github/blob/main/barsense/detail-barsense.md">팀 프로젝트 페이지 →</a></b> &nbsp;·&nbsp;
+  <b>📄 <a href="./competition-2026/BarSense_창업경진대회_발표자료.pdf">창업경진대회 발표자료 →</a></b> &nbsp;·&nbsp;
+  <b>📄 <a href="./smirp-2026/BarSense_SMIRP_2026_발표자료.pdf">학술대회 발표자료 →</a></b> &nbsp;·&nbsp;
+  <b>🔒 코드 비공개</b>
+</p>
 
 <p align="left">
   <img src="./smirp-2026/prototypes.jpg" width="85%" alt="1차 시제품, 2차 시제품, PCB 기판과 앱 화면">
@@ -42,7 +34,7 @@
 
 ---
 
-## 🙋 My Role
+## 👨‍💻 My Role
 
 팀 대표로 소프트웨어와 발표를 맡았습니다. 하드웨어·펌웨어는 팀원 이승찬이 담당했습니다.
 

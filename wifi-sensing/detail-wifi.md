@@ -3,12 +3,16 @@
 > **ESP32와 Wi-Fi CSI를 활용해 저비용 낙상 감지의 가능성과 한계를 검증하고,
 > 이를 안전 모니터링 창업 아이디어로 확장한 프로젝트**
 
-팀 프로젝트 · 2026 · 팀장 · 2026 모두의 창업 아이디어 제출
+팀 프로젝트 · 2026 · 2026 모두의 창업 아이디어 제출 · **팀장**
+
+<p>
+  <b>▶ <a href="https://youtu.be/SbuymPcJXyY">프로젝트 영상 →</a></b>
+</p>
 
 <p align="left">
   <a href="https://youtu.be/SbuymPcJXyY"><img src="https://img.youtube.com/vi/SbuymPcJXyY/maxresdefault.jpg" width="60%" alt="Wi-Fi Sensing 프로젝트 영상 썸네일"></a>
   <br>
-  <sub>▶ <a href="https://youtu.be/SbuymPcJXyY">프로젝트 영상 보기</a></sub>
+  <sub>이미지를 누르면 프로젝트 영상이 열립니다</sub>
 </p>
 
 카메라나 웨어러블 없이도 Wi-Fi 신호 변화를 이용해
