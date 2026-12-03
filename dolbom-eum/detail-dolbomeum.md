@@ -20,9 +20,9 @@
 </table>
 
 <p align="left">
-  <a href="https://youtu.be/TugMutPtbhA"><img src="./demo-thumb.jpg" width="85%" alt="돌봄e음 시연 화면: 통합돌봄 홈과 신청하기 버튼"></a>
+  <a href="https://youtu.be/TugMutPtbhA"><img src="./screen-home.jpg" width="85%" alt="돌봄e음 홈 화면: 살던 곳에서 이어지는 돌봄, 돌봄 신청하기 버튼"></a>
   <br>
-  <sub>시연 영상 첫 화면 · 보건복지부 통합돌봄 누리집 디자인을 참고한 시연용 화면이며, 모든 신청·대상자 정보는 가상 데이터입니다</sub>
+  <sub>돌봄e음 홈 (가상 사례 시연 모드) · 모든 신청·대상자 정보는 가상 데이터입니다 · 이미지를 누르면 시연 영상이 열립니다</sub>
 </p>
 
 ---
@@ -59,17 +59,23 @@
 - 서비스 연계·제공 현황 기록, 모니터링 차수 추가와 시군구 후속 검토
 
 <p align="left">
-  <img src="./district-plan.png" width="42%" alt="담당자 신청 상세: 지원계획에 선택한 서비스와 계획 확정 입력">
-  <img src="./nhis-catalog.png" width="42%" alt="공단 서비스 조회: 지역·분류 필터와 검색 결과, 출처 표시">
+  <img src="./screen-apply.jpg" width="42%" alt="돌봄 신청서 작성 1단계: 신청 유형, 돌봄받는 분 정보 입력">
+  <img src="./screen-consent.jpg" width="42%" alt="2단계: 항목별 동의, 가상 증빙 사진 첨부, 서명">
   <br>
-  <sub>지원계획 확정 화면 · 공단 서비스 자원 조회 (출처·기준일 표시)</sub>
+  <sub>신청자 · 신청서 작성 (3단계 중 1단계) · 동의·증빙 첨부·서명</sub>
 </p>
 
 <p align="left">
-  <img src="./town-history.png" width="42%" alt="신청 건 처리 이력: 단계별 담당자와 상태 변경 기록">
-  <img src="./ocr-evidence.jpg" width="42%" alt="OCR 대조용 가상 대상자 확인서 예시">
+  <img src="./screen-ocr.jpg" width="85%" alt="담당자 OCR 자동 대조: 성명·생년월일·식별자는 일치, 주소는 불일치로 표시">
   <br>
-  <sub>단계별 처리 이력 · OCR 대조 시연에 쓰는 가상 증빙</sub>
+  <sub>담당자 · OCR 자동 대조 — 증빙 사진의 주소(돌봄로 30)가 신청값(돌봄로 10)과 달라 <b>불일치</b>로 표시</sub>
+</p>
+
+<p align="left">
+  <img src="./screen-catalog.jpg" width="42%" alt="공단 서비스·기관 조회: 충청남도 천안시 '방문' 검색 결과 355건">
+  <img src="./district-plan.png" width="42%" alt="담당자 신청 상세: 지원계획에 선택한 서비스와 계획 확정 입력">
+  <br>
+  <sub>공단 서비스 자원 검색 (출처·기준일 표시) · 지원계획 확정</sub>
 </p>
 
 ---

@@ -15,9 +15,16 @@ Science Arc는 초등학생을 대상으로,
 팀 프로젝트 · 2026 · 생명과학 구역 개발 · XR 상호작용 · 실기기 QA · 2026 AI·가상융합(XR) 서비스 개발자 경진대회 출품
 
 <p align="left">
-  <a href="https://youtu.be/yarv2uz097o"><img src="https://img.youtube.com/vi/yarv2uz097o/maxresdefault.jpg" width="70%" alt="Science Arc VR 데모 영상 썸네일"></a>
+  <a href="https://youtu.be/yarv2uz097o"><img src="./scene-logo.jpg" width="70%" alt="Science Arc 로고와 중앙 연구소의 태양계 모형"></a>
   <br>
-  <sub>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 보기</a></sub>
+  <sub>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 보기</a> · 이 페이지의 장면은 모두 데모 영상에서 캡처했습니다</sub>
+</p>
+
+<p align="left">
+  <img src="./scene-intro.jpg" width="42%" alt="안내 캐릭터가 사이언스 아크를 소개하는 장면">
+  <img src="./scene-story.jpg" width="42%" alt="연구소 문 앞에서 안내 패널과 함께 탐험을 시작하는 장면">
+  <br>
+  <sub>안내 캐릭터의 소개 · 스토리를 따라 연구소를 탐험</sub>
 </p>
 
 ---
@@ -31,17 +38,31 @@ Science Arc는 중앙 연구소를 중심으로
   - 불꽃반응 관찰
   - 렌즈와 거울을 활용한 빛의 반사·굴절 체험
 
+<p align="left">
+  <img src="./scene-flame.jpg" width="42%" alt="불꽃색 구역: 연소와 빛의 굴절을 체험하는 구역">
+  <img src="./scene-light.jpg" width="42%" alt="고대 렌즈 장치로 빛의 굴절을 관찰">
+</p>
+
 - ⚡ **전기**
   - 도체와 부도체 구분
   - 전지 직렬 연결과 전자석의 힘 변화 체험
+
+<p align="left">
+  <img src="./scene-electric.jpg" width="42%" alt="전기 구역 입구: 배선과 장비가 놓인 방">
+  <img src="./scene-circuit.jpg" width="42%" alt="전지를 끼워 회로를 잇는 퍼즐">
+</p>
 
 - 🪐 **태양계**
   - 행성의 특징과 순서 학습
   - 행성 모형을 올바른 궤도에 직접 배치
 
+<p align="left">
+  <img src="./scene-solar.jpg" width="42%" alt="행성 모형을 받침대에 올려 태양계 모형을 완성">
+</p>
+
 - 🫀 **생명과학**
   - 구강 → 식도 → 위 → 소장 → 대장
-  - 인체 내부를 이동하며 소화 과정 체험
+  - 인체 내부를 이동하며 소화 과정 체험 (제가 담당한 구역 · 데모 영상에는 포함되지 않음)
 
 각 구역에서 획득한 에너지 코어는 중앙 연구소의 진행 상태에 반영되며,
 네 개의 코어를 모두 모으면 최종 코어 복원 단계로 이어집니다.
