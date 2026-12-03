@@ -2,10 +2,11 @@
 
 > **교통사고 상황을 말로 적으면, 실제 판결문으로 학습한 AI가 예상 형벌과 형량을 알려 주는 카카오톡 챗봇**
 
-팀 프로젝트 · 2023 · AWS · KT AICE 빅데이터·AI 경진대회 · 4인 팀 「트래블러」 · **데이터 수집·전처리 · 챗봇·서버 개발**
+팀 프로젝트 · 2023.05.16 – 09.20 개발 · 2023.11 전시 · AWS · KT AICE 빅데이터·AI 경진대회 · 4인 팀 「트래블러」 · **데이터 수집·전처리 · 챗봇·서버 개발**
 
 🏆 **KT 부문 TOP 3** — 2023 AWS · KT AICE 빅데이터·AI 경진대회 · [Certificate](./award-trachat.png)  
-🏫 **교내 대표작** — 2023 SW인재페스티벌(킨텍스) 상명대학교 우수작품관 출품
+🏫 **교내 대표작** — 2023 SW인재페스티벌(킨텍스) 상명대학교 우수작품관 출품  
+🤖 **THE AI SHOW 2023 (TAS)** — 2023.11.16–17 DDP 아트홀 출품·부스 운영
 
 <p>
   <b>🏫 <a href="https://www.instagram.com/p/CzdMbSzxgBM/">학교 공식 Instagram 소개 →</a></b> &nbsp;·&nbsp;
@@ -80,6 +81,7 @@ SKTBrain **KoBERT**로 전이학습해 두 단계로 예측합니다.
 - 형벌 종류 → 형량 범위 2단계 KoBERT 예측을 카카오톡 챗봇으로 제공
 - **2023 AWS · KT AICE 빅데이터·AI 경진대회 KT 부문 TOP 3** 🏆
 - **교내 대표작**으로 2023 SW인재페스티벌 상명대학교 우수작품관 출품, 이틀간 방문객 대상 현장 시연
+- 이어 THE AI SHOW 2023(TAS, DDP)에 출품해 부스 운영
 
 <p align="left">
   <img src="./award-trachat.png" width="32%" alt="AWS · KT AICE 빅데이터·AI 경진대회 KT 부문 TOP 3 상장">
