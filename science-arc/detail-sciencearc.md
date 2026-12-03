@@ -12,13 +12,19 @@ Science Arc는 초등학생을 대상으로,
 과학 개념을 단순히 설명하는 방식에서 벗어나,
 **VR의 공간감과 상호작용을 활용해 직접 관찰하고 조작하며 학습하는 경험**을 목표로 개발했습니다.
 
-[▶ Demo Video](https://youtu.be/yarv2uz097o)
+팀 프로젝트 · 2026 · 생명과학 구역 개발 · XR 상호작용 · 실기기 QA · 2026 AI·가상융합(XR) 서비스 개발자 경진대회 출품
+
+<p align="left">
+  <a href="https://youtu.be/yarv2uz097o"><img src="https://img.youtube.com/vi/yarv2uz097o/maxresdefault.jpg" width="70%" alt="Science Arc VR 데모 영상 썸네일"></a>
+  <br>
+  <sub>▶ <a href="https://youtu.be/yarv2uz097o">데모 영상 보기</a></sub>
+</p>
 
 ---
 
 ## 🔍 Project Overview
 
-Science Ark는 중앙 연구소를 중심으로
+Science Arc는 중앙 연구소를 중심으로
 네 개의 과학 구역을 선택해 체험하는 허브형 구조로 구성했습니다.
 
 - 🔥 **불꽃색 & 빛**
