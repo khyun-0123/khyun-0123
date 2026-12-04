@@ -77,7 +77,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 `2026.09 — 2026.11`
 
 **LikeLion at Sangmyung University 11th**  
-`2023.03 — 2023.12`
+`2023.01 — 2023.12` · 백엔드 트랙 수료 · 11기 중앙 해커톤 참가 (2023.08)
 
 **CodeCure at Sangmyung University**  
 `2023.03 — 2023.12`
