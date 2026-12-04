@@ -53,8 +53,9 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 - **AX 우수팀 (1위 · 단독 수상팀)** — TechBrief *(2026 천안형 글로벌 인재육성 사업)* `2026` · [Certificate](https://github.com/khyun-0123/techbrief/blob/main/award-techbrief.png)
 - **우수상** — BarSense *(상명대학교 2026학년도 창업경진대회)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/competition-2026/award-kimjaehyun.png)
 - **최우수상** — 안서동 흡연환경 개선 프로젝트 *(지역사회와 리빙랩 · 충남리빙랩연구소 소장 명의)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/award-smoke.png)
-- **우수상** — 산불지기 *(제1사단 창업경진대회)* `2025` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/award-wildfire.png)
+- **우수상** — 산불지기 *(제1사단 전진부대 창업경진대회)* `2025` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/award-wildfire.png)
 - **KT 부문 TOP 3** — TraChat *(AWS · KT AICE 빅데이터·AI 경진대회, 교내 대표작으로 SW인재페스티벌·THE AI SHOW 2023 출품)* `2023` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/trachat/award-trachat.png)
+- **표창** — 충남원 지역 연계 장애인 가요제 프로젝트 `2023`
   
 ---
 
@@ -68,6 +69,9 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 
 **충청권 ICT 현장적용 프로젝트**  
 `2026.10 — Present`
+
+**대한민국 육군 제1사단 — C4I(지휘통제체계) 운용·정비병 · 분대장**  
+`2024.04 — 2025.10` · 육군정보통신학교 전술C4I 운용·정비 과정 수료
 
 **AX 글로벌 인재육성 제4기 천안형**  
 `2026.09 — 2026.11`
