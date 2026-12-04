@@ -89,10 +89,10 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 ## 🛠 Skills
 
 **Languages**  
-`Python` `C++` `Swift` `JavaScript` `Java`
+`Python` `JavaScript` `TypeScript` `C++` `Swift` `Kotlin` `Java`
 
 **Frameworks & Tools**  
-`Unity` `Django` `Flask` `Git` `GitHub`
+`React` `Node.js` `FastAPI` `Django` `Flask` `Unity` `Ollama` `Git` `GitHub`
 
 **Currently Exploring**  
 `AI` `XR` `LLMs` `Local AI` `Automation` · [Velog Notes](https://velog.io/@khyun-0123/series)
