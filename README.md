@@ -9,7 +9,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 ## 💻 Selected Development Projects
 
 <sub>📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · ▶ 영상 · 🔒 = 코드 비공개</sub>
-<br><sub>🤖 2026년 프로젝트는 AI 코딩 도구와 협업해 구현했고, 기획·판단·검증은 직접 했습니다. 2023년 TraChat까지는 직접 코딩했습니다.</sub>
+<br><sub>🤖 2023년 TraChat까지는 직접 코딩했고, 2025년 이후 프로젝트는 AI 코딩 도구와 협업해 구현했습니다. 기획·판단·검증은 직접 했습니다.</sub>
 
 | Project | Period | 소개 · 내 역할 | Links |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 | Project | Period | 소개 · 내 역할 | Links |
 | --- | --- | --- | --- |
 | **Wi-Fi Sensing Fall Detection** | 2026 | ESP32 Wi-Fi CSI로 낙상 감지의 가능성과 한계를 검증한 실험형 프로젝트 · **5인 팀 「저희도새내기에요」 팀장** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/wifi-sensing/detail-wifi.md) · ▶ [영상](https://youtu.be/SbuymPcJXyY) |
-| **DateOne** | 2025 | 커플 데이트 비용 기록·정산 iOS 앱, TestFlight 베타 배포 · **1인 개발** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/date-one/detail-dateone.md) · 🔒 |
+| **DateOne** | 2025 | 커플 데이트 비용 기록·정산 iOS 앱, TestFlight 베타 배포 · **1인 프로젝트 (구현은 AI 협업)** | 📄 [소개](https://github.com/khyun-0123/khyun-0123/blob/main/date-one/detail-dateone.md) · 🔒 |
 | **Assignment Calendar** | 2023 | LMS 과제와 Google Calendar를 연동한 일정 자동화 도구 | 💻 [코드](https://github.com/khyun-0123/sangmyung_todo_calender) |
 | **Tomato Market** | 2023 | 디지털 격차 완화를 위한 농수산물 거래 Web & Android 서비스 | 💻 [코드](https://github.com/khyun-0123/nongga-mart-project) |
 | **Campus Meal Chatbot** | 2023 | 이미지 크롤링과 OCR 기반의 교내 학식 정보 챗봇 | 💻 [코드](https://github.com/khyun-0123/haksik_alarm) |
