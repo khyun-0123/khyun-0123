@@ -9,6 +9,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 ## 💻 Selected Development Projects
 
 <sub>📄 소개 = 프로젝트 개요와 내 역할 · 💻 코드 = 공개 저장소 · ▶ 영상 · 🔒 = 코드 비공개</sub>
+<br><sub>🤖 2026년 프로젝트는 AI 코딩 도구와 협업해 구현했고, 기획·판단·검증은 직접 했습니다. 2023년 TraChat까지는 직접 코딩했습니다.</sub>
 
 | Project | Period | 소개 · 내 역할 | Links |
 | --- | --- | --- | --- |
