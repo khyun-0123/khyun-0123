@@ -65,7 +65,7 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 `2023.03 — Present`
 
 **청년 공공 AX 서포터즈 - 행정안전부 X NIA**  
-`2026.09 — Present`
+`2026.09 — Present` · 2026 공공 AI 대전환 챌린지 「AI 정부 실험실 챔피언십」 결선 평가단 (2026.11.25)
 
 **충청권 ICT 현장적용 프로젝트**  
 `2026.10 — Present`
