@@ -233,7 +233,7 @@ VR 콘텐츠는 Unity Editor에서 정상적으로 동작하더라도
 ## 🛠 Tech Stack
 
 **Development**  
-`Unity` `C#` `XR Interaction Toolkit` `Blender`
+`Unity` `XR Interaction Toolkit` `Blender`
 
 **AI-assisted Workflow**  
 `Codex` `MCP`
