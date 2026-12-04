@@ -119,6 +119,8 @@ Light Mode와 Dark Mode에 모두 대응하고,
 
 ## 👨‍💻 My Role
 
+> 구현은 AI 코딩 도구(Claude Code 등)와 협업했고, 무엇을 만들지 정하고 결과가 맞는지 확인하는 일은 직접 했습니다.
+
 DateOne은 **개인 프로젝트로 기획부터 개발, 테스트, 베타 배포까지 직접 진행했습니다.**
 
 ### Planning & Development
