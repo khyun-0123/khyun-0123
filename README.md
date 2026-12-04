@@ -81,6 +81,9 @@ Interested in **Software · AI · XR · LLMs · Local AI · Automation**
 
 **CodeCure at Sangmyung University**  
 `2023.03 — 2023.12` · 개발부 임원 · 기초상식반 강의 (Velog · 백준 · Git/GitHub)
+- 「개발자 기본 소양 기르기」 강의를 임원 2명이 함께 준비·진행
+- 백준 실습: 가입부터 문제 3개 풀이·제출까지
+- Git 버전 관리·브랜치 설명, GitHub 저장소 만들기 실습
 
 ---
 
