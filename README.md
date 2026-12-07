@@ -60,7 +60,7 @@ Interested in **AI Services · LLMs · Local AI · XR · Automation**
 
 ## 🏆 Awards
 
-- **AX 우수팀 1위** — TechBrief · 8인 팀장, 모든 심사 발표 *(2026 천안형 글로벌 인재육성 사업, 단독 수상팀)* `2026` · [Certificate](https://github.com/khyun-0123/techbrief/blob/main/award-techbrief.png)
+- **AX 우수팀 1위** — TechBrief · 8인 팀장, 모든 심사 발표 *(2026 천안형 글로벌 인재육성 사업, 단독 수상팀 · 1차·2차·최종 심사 모두 1위)* `2026` · [Certificate](https://github.com/khyun-0123/techbrief/blob/main/award-techbrief.png)
 - **우수상** — BarSense · 3인 팀장 *(상명대학교 2026학년도 창업경진대회)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/competition-2026/award-kimjaehyun.png)
 - **최우수상** — 흡연환경 개선 프로젝트 · 팀 대표 *(지역사회와 리빙랩)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/award-smoke.png)
 - **우수상** — 산불지기 · 발표·서버·AI *(제1사단 전진부대 창업경진대회)* `2025` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/award-wildfire.png)
