@@ -72,26 +72,20 @@ Interested in **AI Services · LLMs · Local AI · XR · Automation**
 
 ## 🎓 Experience
 
-**Sangmyung University — Department of Software**  
-`2023.03 — Present`
-
-**충청권 ICT 현장적용 프로젝트** — 의료기기 포장 적합성 검사 팀 리더  
-`2026.10 — Present`
-
-**청년 공공 AX 서포터즈** — 행정안전부장관 위촉 · 공공 AI 대전환 챌린지 결선 평가단  
-`2026.09 — 2027.01`
-
-**AX 글로벌 인재육성 제4기 천안형** — 10주 액션러닝 · TechBrief 팀장  
-`2026.09 — 2026.11`
-
-**대한민국 육군 — C4I(지휘통제체계) 운용·정비병** — 분대장 · 장애 조치 지침서·인수인계서 작성  
-`2024.04 — 2025.10`
-
-**LikeLion at Sangmyung University 11th** — 백엔드 트랙 수료 · 중앙 해커톤 참가  
-`2023.01 — 2023.12`
-
-**CodeCure at Sangmyung University** — 개발부 임원 · 기초반 강의 · 학식 OCR 챗봇 · 동아리 웹 백엔드  
-`2023.03 — 2023.12`
+- **Sangmyung University — Department of Software**  
+  `2023.03 — Present`
+- **충청권 ICT 현장적용 프로젝트** — 의료기기 포장 적합성 검사 팀 리더  
+  `2026.10 — Present`
+- **청년 공공 AX 서포터즈** — 행정안전부장관 위촉 · 공공 AI 대전환 챌린지 결선 평가단  
+  `2026.09 — 2027.01`
+- **AX 글로벌 인재육성 제4기 천안형** — 10주 액션러닝 · TechBrief 팀장  
+  `2026.09 — 2026.11`
+- **대한민국 육군 — C4I(지휘통제체계) 운용·정비병** — 분대장 · 장애 조치 지침서·인수인계서 작성  
+  `2024.04 — 2025.10`
+- **LikeLion at Sangmyung University 11th** — 백엔드 트랙 수료 · 중앙 해커톤 참가  
+  `2023.01 — 2023.12`
+- **CodeCure at Sangmyung University** — 개발부 임원 · 기초반 강의 · 학식 OCR 챗봇 · 동아리 웹 백엔드  
+  `2023.03 — 2023.12`
 
 ---
 
