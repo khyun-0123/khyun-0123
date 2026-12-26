@@ -4,7 +4,7 @@
 현장의 문제를 듣고, AI로 만들고, 숫자로 확인하는 개발자입니다.
 
 Interested in **AI Services · LLMs · Local AI · XR · Automation**  
-🏆 수상·표창 10회 &nbsp;·&nbsp; 👥 팀장·대표 5회 (최대 8명) &nbsp;·&nbsp; 🏢 기업 과제 2건
+🏆 수상·표창 11회 &nbsp;·&nbsp; 👥 팀장·대표 5회 (최대 8명) &nbsp;·&nbsp; 🏢 기업 과제 2건
 
 ---
 
@@ -24,7 +24,7 @@ Interested in **AI Services · LLMs · Local AI · XR · Automation**
 | Project | Period | Description | Link |
 | --- | --- | --- | --- |
 | **TechBrief** 🏆 | 2026 | 근거가 붙은 기술 위협·기회 보고서 자동화 웹 서비스<br>**8인 팀장** · 보고서 초안 4~5시간 → 약 2분 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/techbrief/detail-techbrief.md) · [GitHub](https://github.com/khyun-0123/techbrief) |
-| **의료기기 포장 검사** | 2026 ~ | 포장 라벨이 기준에 맞는지 판정하는 웹 시제품 (진행 중)<br>**3인 팀장** · 합성 라벨 93% 바로 판정 | Private |
+| **PackSignal** 🏆 | 2026 ~ | 의료기기 포장 검사 웹 시제품 · 합성 라벨 93% 바로 판정<br>**3인 팀장** · 충청권 ICT 현장적용 프로젝트 **대상(1위)** | Private |
 | **EasyWeb** | 2026 | 복잡한 기관 홈페이지를 고령 사용자용 큰 버튼 6개로 보여 주는 Chrome 확장<br>**1인 개발** · 필수 메뉴 포함률 37 → 42% | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/easyweb/detail-easyweb.md) · [GitHub](https://github.com/khyun-0123/easyweb) |
 | **BarSense** 🏆 | 2026 | 바벨 기울기·반복 횟수를 재고 운동 기록을 남기는 센서·앱<br>**3인 팀장** · 창업경진대회 우수상 | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md) |
 | **돌봄e음** | 2026 | 통합돌봄 신청부터 모니터링까지 잇는 공공서비스 웹<br>**5인 팀 · UI/UX·프론트엔드** | [Details](https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md) · [GitHub](https://github.com/p-rebel/Dolbom-eum) |
@@ -60,6 +60,7 @@ Interested in **AI Services · LLMs · Local AI · XR · Automation**
 
 ## 🏆 Awards
 
+- **대상(1위)** — PackSignal · 의료기기 포장 적합성 검사 · 3인 팀장 *(충청권 ICT 현장적용 프로젝트)* `2026`
 - **AX 우수팀 1위** — TechBrief · 8인 팀장, 모든 심사 발표 *(2026 천안형 글로벌 인재육성 사업, 단독 수상팀 · 1차·2차·최종 심사 모두 1위)* `2026` · [Certificate](https://github.com/khyun-0123/techbrief/blob/main/award-techbrief.png)
 - **우수상** — BarSense · 3인 팀장 *(상명대학교 2026학년도 창업경진대회)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/barsense/competition-2026/award-kimjaehyun.png)
 - **최우수상** — 흡연환경 개선 프로젝트 · 팀 대표 *(지역사회와 리빙랩)* `2026` · [Certificate](https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/award-smoke.png)
@@ -74,7 +75,7 @@ Interested in **AI Services · LLMs · Local AI · XR · Automation**
 
 - **Sangmyung University — Department of Software**  
   `2023.03 — Present`
-- **충청권 ICT 현장적용 프로젝트** — 의료기기 포장 적합성 검사 팀 리더  
+- **충청권 ICT 현장적용 프로젝트** — PackSignal 팀장 · 대상(1위)<br>
   `2026.10 — Present`
 - **청년 공공 AX 서포터즈** — 행정안전부장관 위촉 · 공공 AI 대전환 챌린지 결선 평가단  
   `2026.09 — 2027.01`
