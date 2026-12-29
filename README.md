@@ -4,7 +4,7 @@
 
 🎓 김재현 · 상명대학교 소프트웨어학과  
 💡 LLM Agents · LLM Evaluation · Local AI · AI Automation · Web Accessibility  
-📮 [Email](mailto:jhkim8669@naver.com) · [Velog](https://velog.io/@khyun-0123/series)
+📮 [Email](mailto:jhkim8669@naver.com) · [Velog](https://velog.io/@khyun-0123/posts)
 
 <br>
 
@@ -30,7 +30,7 @@
 <td>고령 사용자의 웹 접근성을 위한 Chrome 확장<br>자동 접근성 검사 21개 조건 <b>위반 0건</b> (실사용자 평가 전)<br>담당: 기능 찾기 규칙·순위 AI·화면 <code>TypeScript</code> <code>LightGBM</code> <code>Playwright</code></td>
 </tr>
 <tr>
-<td><b>Personal Assistant</b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-drive.png" width="64" align="top" alt="개발 주도">&nbsp;2026~<br>비공개 · 2인 팀</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/personal-assistant/detail-personal-assistant.md">Personal Assistant</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-drive.png" width="64" align="top" alt="개발 주도">&nbsp;2026~<br>비공개 · 2인 팀</td>
 <td>메일·지출·일정·GitHub를 내 기기에 모으는 개인 워크스페이스 (개발 중)<br>기기 안 <b>암호화 DB</b> · AI가 읽는 범위를 승인하는 <b>MCP 서버</b><br>담당: 구조 설계·데이터 수집·앱 화면 <code>Python</code> <code>SQLCipher</code> <code>Ollama</code></td>
 </tr>
 </tbody>
@@ -220,6 +220,34 @@
 </table>
 
 🎖️ **그 외 5회** — 육군용사상, 대대장 표창 2회, 장애인 가요제 프로젝트 표창, 상명 에세이경진대회 우수상
+
+<br>
+
+---
+
+## ✍️ Writing
+
+<table>
+<thead>
+<tr><th align="left" width="146">Topic&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th><th align="left" width="710">Post</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/wr-local.png" width="120" align="top" alt="로컬 AI"></td>
+<td><a href="https://velog.io/@khyun-0123/2-Mac-mini%EC%97%90-Ollama-%EC%98%AC%EB%A6%AC%EA%B3%A0-%EB%AA%A8%EB%8D%B8-%EC%8B%A4%ED%96%89%ED%95%B4%EB%B3%B4%EA%B8%B0">Mac mini에 Ollama 올리고 모델 실행해보기</a> · 2026.07</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/wr-factory.png" width="120" align="top" alt="제조 AI"></td>
+<td><a href="https://velog.io/@khyun-0123/%EC%A0%9C%EC%A1%B0-AI-%EB%8F%84%EC%9E%85%EB%A5%A0-0.1-%EC%B6%A9%EC%B2%AD-ICT-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0%ED%9A%8C-%EA%B0%95%EC%97%B0%EC%97%90%EC%84%9C-%EB%93%A3%EA%B3%A0-%EC%B0%BE%EC%95%84%EB%B3%B8-%EA%B2%83%EB%93%A4">제조 AI 도입률 0.1%, 강연에서 듣고 찾아본 것들</a> · 2026.12</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/wr-oss.png" width="120" align="top" alt="오픈소스"></td>
+<td><a href="https://velog.io/@khyun-0123/Tech-Scrapbook-001-%EB%AC%B8%EC%84%9C%EB%A1%9C%EA%B7%B8%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80UI%EB%A5%BC-%EB%8B%A4%EB%A3%A8%EB%8A%94-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-6%EA%B0%80%EC%A7%80">문서·로그·브라우저·UI를 다루는 오픈소스 6가지</a> · 2026.12</td>
+</tr>
+</tbody>
+</table>
+
+📝 [Velog에서 전체 글 보기](https://velog.io/@khyun-0123/posts)
 
 <br>
 
