@@ -49,7 +49,7 @@
 <tbody>
 <tr>
 <td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md">BarSense</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead.png" width="64" align="top" alt="팀장">&nbsp;2026</td>
-<td>바벨 기울기·반복 횟수를 재고 기록하는 IMU 센서·앱<br><b>2026 SMIRP 학술대회 입선</b> · 포스터 전시 및 영상 발표</td>
+<td>바벨 기울기·반복 횟수를 재고 기록하는 IMU 센서·앱<br><b>상명대학교 창업경진대회 우수상</b><br><b>SMIRP 학술대회 입선</b></td>
 </tr>
 <tr>
 <td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md">돌봄e음</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team5.png" width="64" align="top" alt="5인 팀">&nbsp;2026</td>
