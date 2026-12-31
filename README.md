@@ -1,4 +1,4 @@
-<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header-mobile-v2.png"><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header-v2.png" width="100%" alt="Jae Hyun Kim, AI & Software Developer. Software Undergraduate @ Sangmyung University. 수상·표창 12회, 팀장·대표 5회 (최대 8명), 기업 과제 2건"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header-mobile.png"><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header.png" width="100%" alt="Jae Hyun Kim, AI & Software Developer. Software Undergraduate @ Sangmyung University. 수상·표창 12회, 팀장·대표 5회 (최대 8명), 기업 과제 2건"></picture></p>
 
 **현장의 문제를 정의하고, AI와 소프트웨어로 해결하며, 데이터로 검증하는 개발자입니다.**
 
@@ -49,7 +49,7 @@
 <tbody>
 <tr>
 <td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md">BarSense</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead.png" width="64" align="top" alt="팀장">&nbsp;2026</td>
-<td>바벨 기울기·반복 횟수를 재고 기록하는 IMU 센서·앱<br><b>상명대학교 창업경진대회 우수상</b><br><b>SMIRP 학술대회 입선</b></td>
+<td>바벨 기울기·반복 횟수를 재고 기록하는 IMU 센서·앱<br>창업경진대회 <b>우수상</b> · SMIRP 학술대회 <b>입선</b><br>담당: iOS/Android 앱·센서 통신 구조</td>
 </tr>
 <tr>
 <td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md">돌봄e음</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team5.png" width="64" align="top" alt="5인 팀">&nbsp;2026</td>
@@ -209,8 +209,8 @@
 <td><b>BarSense</b> · 상명대학교 창업경진대회 · 2026 · <a href="https://github.com/khyun-0123/khyun-0123/blob/main/barsense/competition-2026/award-kimjaehyun.png">Certificate</a></td>
 </tr>
 <tr>
-<td><b>입선</b></td>
-<td><b>BarSense</b> · 상명대학교 SMIRP 학술대회 · 2026 · <a href="./barsense/smirp-2026/BarSense_SMIRP_2026_발표자료.pdf">발표자료</a></td>
+<td><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/aw-prize.png" width="120" align="top" alt="입선"></td>
+<td><b>BarSense</b> · 상명대학교 SMIRP 학술대회 · 2026 · <a href="https://github.com/khyun-0123/khyun-0123/blob/main/barsense/smirp-2026/BarSense_SMIRP_2026_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf">발표자료</a></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/aw-exc.png" width="120" align="top" alt="우수상"></td>
