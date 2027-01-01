@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td><code>2026.09</code>&nbsp;~ <code>2026.11</code></td>
-<td><b>AX 글로벌 인재육성 제4기 천안형</b> · 10주 액션러닝</td>
+<td><b>AX 글로벌 인재육성 제4기 천안형</b> · TechBrief 8인 팀장, AX 우수팀 1위, 10주 액션러닝</td>
 </tr>
 <tr>
 <td><code>2024.04</code>&nbsp;~ <code>2025.10</code></td>
