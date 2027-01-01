@@ -1,4 +1,4 @@
-<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header-mobile.png"><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header.png" width="100%" alt="Jae Hyun Kim, AI & Software Developer. Software Undergraduate @ Sangmyung University. 수상·표창 12회, 팀장·대표 5회 (최대 8명), 기업 과제 2건"></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header-mobile.png"><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/header.png" width="100%" alt="Jae Hyun Kim, AI & Software Developer. Software Undergraduate @ Sangmyung University. 수상·표창 12회, 팀장·대표 6회 (최대 8명), 기업 과제 2건"></picture></p>
 
 **현장의 문제를 정의하고, AI와 소프트웨어로 해결하며, 데이터로 검증하는 개발자입니다.**
 
@@ -14,24 +14,24 @@
 
 <table>
 <thead>
-<tr><th align="left" width="196">Project</th><th align="left" width="660">What & Result</th></tr>
+<tr><th align="left" width="232">Project</th><th align="left" width="624">Description</th></tr>
 </thead>
 <tbody>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/techbrief/detail-techbrief.md">TechBrief</a></b>&nbsp;🥇<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead8.png" width="64" align="top" alt="8인 팀장">&nbsp;2026<br><a href="https://github.com/khyun-0123/techbrief">GitHub</a></td>
-<td>🏢 기업 과제 · <b>근거가 붙은 기술 위협·기회 보고서 자동화 웹 서비스</b><br>•&nbsp;<b>결과</b> 보고서 초안 4~5시간 → <b>약&nbsp;2분</b> (16개 키워드 실측, 사람 검토 제외)<br>•&nbsp;<b>담당</b> 판정 규칙·근거 대조·전체 구조<br>•&nbsp;<b>기술</b> <code>React</code> <code>Node.js</code> <code>PostgreSQL</code></td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/techbrief/detail-techbrief.md">TechBrief</a></b>&nbsp;🥇<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead8.png" width="64" align="top" alt="8인 팀장">&nbsp;2026</td>
+<td><b>근거가 붙은 기술 위협·기회 보고서 자동화 웹 서비스 (기업 과제)</b><br>•&nbsp;<b>결과</b> 보고서 초안 4~5시간 → <b>약&nbsp;2분</b> (16개 키워드 실측, 사람 검토 제외)<br>•&nbsp;<b>담당</b> 판정 규칙·근거 대조·전체 구조<br>•&nbsp;<b>기술</b> <code>React</code> <code>Node.js</code> <code>PostgreSQL</code></td>
 </tr>
 <tr>
-<td><b>PackSignal</b>&nbsp;🥇<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead3.png" width="64" align="top" alt="3인 팀장">&nbsp;2026~<br>비공개 · <a href="https://github.com/field-dev-team">Team</a></td>
-<td>🏢 기업 과제 · <b>AI 기반 의료기기 포장 적합성 검사 시제품</b><br>•&nbsp;<b>결과</b> 판정 정확도 <b>93%</b> (54/58, 가상·합성 사진)<br>•&nbsp;<b>담당</b> 판정 로직·라벨 OCR·전체 설계<br>•&nbsp;<b>기술</b> <code>Python</code> <code>FastAPI</code> <code>PP-OCRv5</code></td>
+<td><b><a href="https://github.com/field-dev-team">PackSignal</a></b>&nbsp;🥇<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead3.png" width="64" align="top" alt="3인 팀장">&nbsp;2026~</td>
+<td><b>AI 기반 의료기기 포장 적합성 검사 시제품 (기업 과제)</b><br>•&nbsp;<b>결과</b> 판정 정확도 <b>93%</b> (54/58, 가상·합성 사진)<br>•&nbsp;<b>담당</b> 판정 로직·라벨 OCR·전체 설계<br>•&nbsp;<b>기술</b> <code>Python</code> <code>FastAPI</code> <code>PP-OCRv5</code></td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/easyweb/detail-easyweb.md">EasyWeb</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-solo.png" width="64" align="top" alt="1인 개발">&nbsp;2026<br><a href="https://github.com/khyun-0123/easyweb">GitHub</a></td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/easyweb/detail-easyweb.md">EasyWeb</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-solo.png" width="64" align="top" alt="1인 개발">&nbsp;2026</td>
 <td><b>고령 사용자의 웹 접근성을 위한 Chrome 확장</b><br>•&nbsp;<b>결과</b> 자동 접근성 검사 21개 조건 <b>위반 0건</b> (실사용자 평가 전)<br>•&nbsp;<b>담당</b> 기능 찾기 규칙·순위 AI·화면<br>•&nbsp;<b>기술</b> <code>TypeScript</code> <code>LightGBM</code> <code>Playwright</code></td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/personal-assistant/detail-personal-assistant.md">Personal Assistant</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-drive.png" width="64" align="top" alt="개발 주도">&nbsp;2026~<br>비공개 · 2인 팀</td>
-<td><b>메일·지출·일정·GitHub를 내 기기에 모으는 개인 워크스페이스 (개발 중)</b><br>•&nbsp;<b>기능</b> 기기 안 암호화 DB, AI가 읽는 범위를 승인하는 MCP 서버<br>•&nbsp;<b>담당</b> 구조 설계·데이터 수집·앱 화면<br>•&nbsp;<b>기술</b> <code>Python</code> <code>SQLCipher</code> <code>Ollama</code></td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/personal-assistant/detail-personal-assistant.md">Personal Assistant</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead2.png" width="64" align="top" alt="2인 팀장">&nbsp;2026~</td>
+<td><b>메일·지출·일정·GitHub를 내 기기에 모으는 개인 워크스페이스 (개발 중)</b><br>•&nbsp;<b>결과</b> 기기 안 <b>암호화 DB</b>와 AI 접근 범위를 승인하는 <b>MCP 서버</b> 구현<br>•&nbsp;<b>담당</b> 구조 설계·데이터 수집·앱 화면<br>•&nbsp;<b>기술</b> <code>Python</code> <code>SQLCipher</code> <code>Ollama</code></td>
 </tr>
 </tbody>
 </table>
@@ -44,24 +44,24 @@
 
 <table>
 <thead>
-<tr><th align="left" width="196">Project</th><th align="left" width="660">Description</th></tr>
+<tr><th align="left" width="232">Project</th><th align="left" width="624">Description</th></tr>
 </thead>
 <tbody>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md">BarSense</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead.png" width="64" align="top" alt="팀장">&nbsp;2026</td>
-<td><b>바벨 기울기·반복 횟수를 재고 기록하는 IMU 센서·앱</b><br>•&nbsp;<b>수상</b> 창업경진대회 우수상, SMIRP 학술대회 입선<br>•&nbsp;<b>담당</b> iOS/Android 앱·센서 통신 구조</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/barsense/detail-barsense.md">BarSense</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead3.png" width="64" align="top" alt="3인 팀장">&nbsp;2026</td>
+<td><b>바벨 기울기·반복 횟수를 재고 기록하는 IMU 센서·앱</b><br>•&nbsp;<b>수상</b> 창업경진대회 우수상, SMIRP 학술대회 입선<br>•&nbsp;<b>담당</b> iOS/Android 앱·센서 통신 구조<br>•&nbsp;<b>기술</b> <code>Swift</code> <code>Kotlin</code> <code>BLE</code></td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md">돌봄e음</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team5.png" width="64" align="top" alt="5인 팀">&nbsp;2026<br><a href="https://github.com/p-rebel/Dolbom-eum">GitHub</a></td>
-<td><b>통합돌봄 신청부터 모니터링까지 잇는 공공서비스 웹</b><br>•&nbsp;<b>담당</b> UI/UX·프론트엔드</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/dolbom-eum/detail-dolbomeum.md">돌봄e음</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team5.png" width="64" align="top" alt="5인 팀">&nbsp;2026</td>
+<td><b>통합돌봄 신청부터 모니터링까지 잇는 공공서비스 웹</b><br>•&nbsp;<b>담당</b> UI/UX·프론트엔드<br>•&nbsp;<b>기술</b> <code>React</code> <code>TypeScript</code> <code>KRDS</code></td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md">Science Arc VR</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team4.png" width="64" align="top" alt="4인 팀">&nbsp;2026<br><a href="https://youtu.be/yarv2uz097o">Video</a></td>
-<td><b>초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠</b><br>•&nbsp;<b>담당</b> 생명과학 구역·XR 상호작용</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/science-arc/detail-sciencearc.md">Science Arc VR</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team4.png" width="64" align="top" alt="4인 팀">&nbsp;2026</td>
+<td><b>초등학생을 위한 스토리 기반 VR 과학 교육 콘텐츠</b><br>•&nbsp;<b>담당</b> 생명과학 구역·XR 상호작용<br>•&nbsp;<b>기술</b> <code>Unity</code> <code>Blender</code></td>
 </tr>
 <tr>
 <td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/trachat/detail-trachat.md">TraChat</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team4.png" width="64" align="top" alt="4인 팀">&nbsp;2023</td>
-<td><b>판결문 데이터 기반 교통사고 형량 예측 AI 챗봇</b><br>•&nbsp;<b>담당</b> 데이터 전처리·챗봇 서버</td>
+<td><b>판결문 데이터 기반 교통사고 형량 예측 AI 챗봇</b><br>•&nbsp;<b>수상</b> KT AICE 빅데이터·AI 경진대회 KT 부문 TOP 3<br>•&nbsp;<b>담당</b> 데이터 전처리·챗봇 서버<br>•&nbsp;<b>기술</b> <code>Python</code> <code>Flask</code> <code>KoBERT</code></td>
 </tr>
 </tbody>
 </table>
@@ -73,40 +73,40 @@
 
 <table>
 <thead>
-<tr><th align="left" width="196">Project</th><th align="left" width="660">Description</th></tr>
+<tr><th align="left" width="232">Project</th><th align="left" width="624">Description</th></tr>
 </thead>
 <tbody>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/detail-smoking.md">흡연환경 개선</a></b>&nbsp;🏆<br>2026</td>
-<td>현장조사·설문·국민신문고로 대학가 꽁초 문제 해결안을 만든 리빙랩 · 팀 대표</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/smoking-environment/detail-smoking.md">흡연환경 개선</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-head5.png" width="64" align="top" alt="5인 대표">&nbsp;2026</td>
+<td><b>대학가 담배꽁초 문제의 해결안을 만든 지역사회 리빙랩</b><br>•&nbsp;<b>수상</b> 지역사회와 리빙랩 최우수상<br>•&nbsp;<b>담당</b> 현장조사·설문 설계·행정 문의</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/detail-wildfire.md">산불지기</a></b>&nbsp;🏆<br>2025</td>
-<td>센서·무선통신·AI 기반 산불 조기 감지 시스템 기획·설계</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/wildfire-protector/detail-wildfire.md">산불지기</a></b>&nbsp;🏆<br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team3.png" width="64" align="top" alt="3인 팀">&nbsp;2025</td>
+<td><b>센서·무선통신·AI 기반 산불 조기 감지 시스템 기획</b><br>•&nbsp;<b>수상</b> 제1사단 창업경진대회 우수상<br>•&nbsp;<b>담당</b> 서버·AI 설계, 발표</td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/wifi-sensing/detail-wifi.md">Wi-Fi Sensing</a></b><br>2026</td>
-<td>ESP32 Wi-Fi CSI로 낙상 감지의 가능성과 한계를 검증한 실험 · 5인 팀장</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/wifi-sensing/detail-wifi.md">Wi-Fi Sensing</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-lead5.png" width="64" align="top" alt="5인 팀장">&nbsp;2026</td>
+<td><b>Wi-Fi CSI로 낙상 감지의 가능성과 한계를 검증한 실험</b><br>•&nbsp;<b>담당</b> 실험 설계·데이터 분석<br>•&nbsp;<b>기술</b> <code>ESP32-S3</code> <code>ESP-IDF</code> <code>Python</code></td>
 </tr>
 <tr>
-<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/date-one/detail-dateone.md">DateOne</a></b><br>2025</td>
-<td>커플 데이트 비용 기록·정산 iOS 앱, TestFlight 배포 · 1인</td>
+<td><b><a href="https://github.com/khyun-0123/khyun-0123/blob/main/date-one/detail-dateone.md">DateOne</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-solo.png" width="64" align="top" alt="1인 개발">&nbsp;2025</td>
+<td><b>커플 데이트 비용을 기록·정산하는 iOS 앱</b><br>•&nbsp;<b>담당</b> 기획·iOS 개발·TestFlight 배포<br>•&nbsp;<b>기술</b> <code>Swift</code></td>
 </tr>
 <tr>
-<td><b>Assignment Calendar</b><br>2023 · 비공개</td>
-<td>LMS 과제와 Google Calendar를 연동한 일정 자동화 도구</td>
+<td><b>Assignment Calendar</b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team4.png" width="64" align="top" alt="4인 팀">&nbsp;2023</td>
+<td><b>LMS 과제를 Google Calendar에 연동하는 자동화 도구</b><br>•&nbsp;<b>기술</b> <code>Python</code> <code>Selenium</code> <code>Google&nbsp;API</code></td>
 </tr>
 <tr>
-<td><b>Tomato Market</b><br>2023 · 비공개</td>
-<td>디지털 격차 완화를 위한 농수산물 거래 Web & Android 서비스</td>
+<td><b>Tomato Market</b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team.png" width="64" align="top" alt="팀">&nbsp;2023</td>
+<td><b>디지털 격차를 줄이는 농수산물 거래 Web & Android 서비스</b><br>•&nbsp;<b>기술</b> <code>Python</code> <code>Django</code></td>
 </tr>
 <tr>
-<td><b>Campus Meal Chatbot</b><br>2023 · <a href="https://github.com/khyun-0123/haksik_alarm">GitHub</a></td>
-<td>식단표 이미지를 OCR로 읽어 알려 주는 교내 학식 디스코드 봇</td>
+<td><b><a href="https://github.com/khyun-0123/haksik_alarm">Campus Meal Chatbot</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-club.png" width="64" align="top" alt="동아리">&nbsp;2023</td>
+<td><b>식단표 이미지를 OCR로 읽어 알려 주는 교내 학식 디스코드 봇</b><br>•&nbsp;<b>기술</b> <code>Python</code> <code>OpenCV</code> <code>Tesseract</code></td>
 </tr>
 <tr>
-<td><b>K-Fitness Web</b><br>2023 · <a href="https://github.com/Soft-Balance/K-Fitness">GitHub</a></td>
-<td>회원·게시판·운동 정보를 갖춘 교내 헬스장 웹 애플리케이션</td>
+<td><b><a href="https://github.com/Soft-Balance/K-Fitness">K-Fitness Web</a></b><br><img src="https://raw.githubusercontent.com/khyun-0123/khyun-0123/main/profile/role-team.png" width="64" align="top" alt="팀">&nbsp;2023</td>
+<td><b>회원·게시판·운동 정보를 갖춘 교내 헬스장 웹</b><br>•&nbsp;<b>기술</b> <code>Node.js</code> <code>Express</code> <code>MySQL</code></td>
 </tr>
 </tbody>
 </table>
