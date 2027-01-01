@@ -269,7 +269,7 @@
 <td><b>상명대학교 소프트웨어학과</b></td>
 </tr>
 <tr>
-<td><code>2026.10</code>&nbsp;~ <code>Present</code></td>
+<td><code>2026.10</code>&nbsp;~ <code>2026.12</code></td>
 <td><b>충청권 특화산업연계 수요기반 ICT 현장적용 프로젝트</b> · PackSignal 3인 팀장, 대상(1위)</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td><code>2026.09</code>&nbsp;~ <code>2026.11</code></td>
-<td><b>AX 글로벌 인재육성 제4기 천안형</b> · TechBrief 8인 팀장, AX 우수팀 1위, 10주 액션러닝</td>
+<td><b>천안형 글로벌 인재육성 사업</b> · TechBrief 8인 팀장, AX 우수팀 1위, 10주 액션러닝</td>
 </tr>
 <tr>
 <td><code>2024.04</code>&nbsp;~ <code>2025.10</code></td>
