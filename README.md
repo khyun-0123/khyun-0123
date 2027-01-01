@@ -270,7 +270,7 @@
 </tr>
 <tr>
 <td><code>2026.10</code>&nbsp;~ <code>Present</code></td>
-<td><b>충청권 ICT 현장적용 프로젝트</b> · PackSignal 3인 팀장, 대상(1위)</td>
+<td><b>충청권 특화산업연계 수요기반 ICT 현장적용 프로젝트</b> · PackSignal 3인 팀장, 대상(1위)</td>
 </tr>
 <tr>
 <td><code>2026.09</code>&nbsp;~ <code>2027.01</code></td>
